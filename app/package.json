@@ -1,0 +1,15 @@
+{
+  "name": "sample-node-mongo-ecs",
+  "version": "1.0.0",
+  "description": "Simple Node.js app connecting to MongoDB, deployed on ECS (EC2) behind an ALB.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.3",
+    "morgan": "^1.10.0"
+  }
+}

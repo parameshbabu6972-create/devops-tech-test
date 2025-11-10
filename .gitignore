@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform.tfvars
+terraform.tfvars.json
+# OS/Editor
+.DS_Store
+.vscode/
+.idea/
